@@ -88,8 +88,6 @@ docker compose up -d
 - **邮箱：** 您可以发送邮件到 [jarvis@2bai.com.cn](mailto:jarvis@2bai.com.cn)联系我们。
 - **微信：** 使用微信扫码加入ChatWiki技术交流群，添加请备注“chatwiki”
 
-<p align="left"><img src="./imgs/contact-us.png" alt="contact-us"></p>
-
 ## 📖 **更新日志**
 
 ---
