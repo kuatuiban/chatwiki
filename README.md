@@ -45,7 +45,6 @@ ChatWiki 是一个专注微信生态的工作流自动化平台，致力于让�
 
 ## 🛸UI
 
-- 🌍 **免费体验网址**： [chatwiki.com](https://chatwiki.com/)
 - 🖼️ **系统截图**：
 
 <p align="center">   <img src="./imgs/ui_1.png" alt="1" width="49%" />   <img src="./imgs/ui_2.png" alt="2" width="49%" /> </p> 
